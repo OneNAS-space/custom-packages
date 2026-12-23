@@ -141,9 +141,11 @@ jobs:
               cd "$GITHUB_WORKSPACE/public/releases"
               ln -snf packages-25.12 packages-25.12.5
               ln -snf packages-25.12 packages-25.12.6
-              mkdir -p 25.12.5 25.12.6
+              ln -snf packages-25.12 packages-25.12.7
+              mkdir -p 25.12.5 25.12.6 25.12.7
               ln -snf ../packages-25.12 25.12.5/packages
               ln -snf ../packages-25.12 25.12.6/packages
+              ln -snf ../packages-25.12 25.12.7/packages
             )
             echo "✅ Release feed (packages-$ver) processed successfully."
           else
